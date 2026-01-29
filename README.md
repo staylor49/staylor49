@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+Junior Finance and Accounting major at Elon University
 <!--
 **staylor49/staylor49** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
